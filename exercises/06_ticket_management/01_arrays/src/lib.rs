@@ -1,7 +1,13 @@
 // TODO: Flesh out the `WeekTemperatures` struct and its method implementations to pass the tests.
 
 pub struct WeekTemperatures {
-    // TODO
+    temperatures: [(Weekday, Option<i32>); 7],
+}
+
+impl PartialEq for WeekTemperatures {
+    fn eq(&self, other: &Self) -> bool {
+        self.temperatures.contains(|weekday| weekday.0 == other.0)
+    }
 }
 
 pub enum Weekday {
@@ -16,11 +22,21 @@ pub enum Weekday {
 
 impl WeekTemperatures {
     pub fn new() -> Self {
-        todo!()
+        WeekTemperatures {
+            temperatures: [
+                (Weekday::Monday, None),
+                (Weekday::Tuesday, None),
+                (Weekday::Wednesday, None),
+                (Weekday::Thursday, None),
+                (Weekday::Friday, None),
+                (Weekday::Saturday, None),
+                (Weekday::Sunday, None),
+            ],
+        }
     }
 
     pub fn get_temperature(&self, day: Weekday) -> Option<i32> {
-        todo!()
+        let that_day = self.temperatures.iter().find(|weekday| weekday.0 == day);
     }
 
     pub fn set_temperature(&mut self, day: Weekday, temperature: i32) {
