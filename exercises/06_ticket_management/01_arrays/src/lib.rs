@@ -1,15 +1,11 @@
 // TODO: Flesh out the `WeekTemperatures` struct and its method implementations to pass the tests.
 
 pub struct WeekTemperatures {
-    temperatures: [(Weekday, Option<i32>); 7],
+    records: [(Weekday, Option<i32>); 7],
 }
 
-impl PartialEq for WeekTemperatures {
-    fn eq(&self, other: &Self) -> bool {
-        self.temperatures.contains(|weekday| weekday.0 == other.0)
-    }
-}
 
+#[derive(PartialEq)]
 pub enum Weekday {
     Monday,
     Tuesday,
@@ -22,8 +18,8 @@ pub enum Weekday {
 
 impl WeekTemperatures {
     pub fn new() -> Self {
-        WeekTemperatures {
-            temperatures: [
+        Self {
+            records: [
                 (Weekday::Monday, None),
                 (Weekday::Tuesday, None),
                 (Weekday::Wednesday, None),
@@ -36,11 +32,36 @@ impl WeekTemperatures {
     }
 
     pub fn get_temperature(&self, day: Weekday) -> Option<i32> {
-        let that_day = self.temperatures.iter().find(|weekday| weekday.0 == day);
+        let index = match day {
+            Weekday::Monday => 0,
+            Weekday::Tuesday => 1,
+            Weekday::Wednesday => 2,
+            Weekday::Thursday => 3,
+            Weekday::Friday => 4,
+            Weekday::Saturday => 5,
+            Weekday::Sunday => 6,
+        };
+
+        let potential_value = self.records.get(index);
+        if let Some(entry) = potential_value {
+            return entry.1;
+        }
+        None
     }
 
     pub fn set_temperature(&mut self, day: Weekday, temperature: i32) {
-        todo!()
+        let index = match day {
+            Weekday::Monday => 0,
+            Weekday::Tuesday => 1,
+            Weekday::Wednesday => 2,
+            Weekday::Thursday => 3,
+            Weekday::Friday => 4,
+            Weekday::Saturday => 5,
+            Weekday::Sunday => 6,
+        };
+
+        let record = &mut self.records[index];
+        record.1 = Some(temperature)
     }
 }
 
