@@ -310,17 +310,7 @@
   <component name="ChangeListManager">
     <list default="true" id="92ee4bfc-5deb-42bd-83b8-45e7604c31c3" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Cargo.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/05_ticket_v2/13_try_from/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/05_ticket_v2/13_try_from/Cargo.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/05_ticket_v2/13_try_from/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/05_ticket_v2/13_try_from/src/lib.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/05_ticket_v2/14_source/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/05_ticket_v2/14_source/Cargo.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/05_ticket_v2/14_source/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/05_ticket_v2/14_source/src/lib.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/05_ticket_v2/15_outro/Cargo.toml" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/05_ticket_v2/15_outro/Cargo.toml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/05_ticket_v2/15_outro/src/description.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/05_ticket_v2/15_outro/src/description.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/05_ticket_v2/15_outro/src/status.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/05_ticket_v2/15_outro/src/status.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/05_ticket_v2/15_outro/src/title.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/05_ticket_v2/15_outro/src/title.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/00_intro/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/00_intro/src/lib.rs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/01_arrays/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/01_arrays/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/02_vec/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/02_vec/src/lib.rs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -341,61 +331,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0020171708552517" />
-      <entry key="MS500" value="1.3894055982283073" />
-      <entry key="S2" value="2.55350310400047" />
-      <entry key="S5" value="3.7524852523487775" />
-      <entry key="S10" value="5.113448223368898" />
-      <entry key="S30" value="8.746937849080918" />
-      <entry key="S60" value="12.89075769019148" />
-      <entry key="M2" value="18.10771421886397" />
-      <entry key="M5" value="31.74912313780958" />
-      <entry key="M10" value="61.39121607962403" />
-      <entry key="M15" value="88.02362152225228" />
-      <entry key="M30" value="136.64645184402133" />
-      <entry key="H1" value="175.0530556714827" />
-      <entry key="H2" value="199.50560791052783" />
-      <entry key="H4" value="219.17726931573645" />
-      <entry key="D1" value="515.3349313244582" />
-      <entry key="W1" value="1610.1311040434266" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000007795906" />
+      <entry key="S2" value="1.0075618415170458" />
+      <entry key="S5" value="1.2108035169707971" />
+      <entry key="S10" value="1.6491279624191257" />
+      <entry key="S30" value="2.5321020922420248" />
+      <entry key="S60" value="3.480265205195646" />
+      <entry key="M2" value="6.567123741437338" />
+      <entry key="M5" value="21.08494835289354" />
+      <entry key="M10" value="50.3072748868969" />
+      <entry key="M15" value="78.76764158631539" />
+      <entry key="M30" value="139.06431483502084" />
+      <entry key="H1" value="193.9336864680541" />
+      <entry key="H2" value="231.8457329888032" />
+      <entry key="H4" value="259.85671832667225" />
+      <entry key="D1" value="562.539133462023" />
+      <entry key="W1" value="1659.503307830274" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="5.324985559858404E-17" />
-      <entry key="MS500" value="5.562418997583118E-4" />
-      <entry key="S2" value="0.15561238292897403" />
-      <entry key="S5" value="0.5745429141514312" />
-      <entry key="S10" value="1.212236651999648" />
-      <entry key="S30" value="3.530914934075018" />
-      <entry key="S60" value="5.823547254475571" />
-      <entry key="M2" value="8.149034219919416" />
-      <entry key="M5" value="12.248498197017572" />
-      <entry key="M10" value="21.077888626253454" />
-      <entry key="M15" value="29.228303851287375" />
-      <entry key="M30" value="44.30960094661353" />
-      <entry key="H1" value="56.328284410637075" />
-      <entry key="H2" value="64.00312286725695" />
-      <entry key="H4" value="69.76105399549796" />
-      <entry key="D1" value="143.45519777147555" />
-      <entry key="W1" value="360.21452885320826" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.0438833171661157E-93" />
+      <entry key="S2" value="6.788504546318317E-24" />
+      <entry key="S5" value="6.223507557114525E-10" />
+      <entry key="S10" value="3.2368459300023415E-5" />
+      <entry key="S30" value="0.05016123558586503" />
+      <entry key="S60" value="0.35159595602830335" />
+      <entry key="M2" value="1.173275914058959" />
+      <entry key="M5" value="4.855166061948319" />
+      <entry key="M10" value="13.107483112235094" />
+      <entry key="M15" value="21.522595551127107" />
+      <entry key="M30" value="39.77842735710595" />
+      <entry key="H1" value="56.63093323150637" />
+      <entry key="H2" value="68.34371090967728" />
+      <entry key="H4" value="76.63878145944147" />
+      <entry key="D1" value="152.4166567848463" />
+      <entry key="W1" value="369.85111707381196" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.005492016926795019" />
-      <entry key="MS500" value="0.5544912320942733" />
-      <entry key="S2" value="2.167634532261841" />
-      <entry key="S5" value="3.8680600030464483" />
-      <entry key="S10" value="5.850265949834491" />
-      <entry key="S30" value="11.879939585650188" />
-      <entry key="S60" value="18.40487448811236" />
-      <entry key="M2" value="26.03856212935016" />
-      <entry key="M5" value="43.85836475170137" />
-      <entry key="M10" value="82.35339160208098" />
-      <entry key="M15" value="117.14928029772267" />
-      <entry key="M30" value="180.8823803299644" />
-      <entry key="H1" value="231.3358955660771" />
-      <entry key="H2" value="263.48330440970454" />
-      <entry key="H4" value="288.92463379974896" />
-      <entry key="D1" value="658.7859544804671" />
-      <entry key="W1" value="1970.3442327659911" />
+      <entry key="MS100" value="0.9138314502294005" />
+      <entry key="MS500" value="0.982139596033356" />
+      <entry key="S2" value="1.0030437738813764" />
+      <entry key="S5" value="1.2087523608606585" />
+      <entry key="S10" value="1.6478739043313717" />
+      <entry key="S30" value="2.5805773948695565" />
+      <entry key="S60" value="3.8258187807142208" />
+      <entry key="M2" value="7.724023674380296" />
+      <entry key="M5" value="25.898021202465483" />
+      <entry key="M10" value="63.35140053981594" />
+      <entry key="M15" value="100.22041554185097" />
+      <entry key="M30" value="178.77928700328212" />
+      <entry key="H1" value="250.5201816699397" />
+      <entry key="H2" value="300.162890427355" />
+      <entry key="H4" value="336.4807430281584" />
+      <entry key="D1" value="714.9513669626264" />
+      <entry key="W1" value="2029.3529863486592" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -407,45 +397,45 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Cargo.Test description::tests.executor": "Run",
-    "Cargo.Test integration.executor": "Run",
-    "Cargo.Test lib::tests (1).executor": "Run",
-    "Cargo.Test lib::tests (2).executor": "Run",
-    "Cargo.Test lib::tests (3).executor": "Run",
-    "Cargo.Test lib::tests (4).executor": "Run",
-    "Cargo.Test lib::tests (5).executor": "Run",
-    "Cargo.Test lib::tests.executor": "Run",
-    "Cargo.Test status::tests.executor": "Run",
-    "Cargo.Test test_saturating_u16.executor": "Run",
-    "Cargo.Test tests::bool_to_u8.executor": "Run",
-    "Cargo.Test tests::test_intro.executor": "Run",
-    "Cargo.Test tests::test_ops.executor": "Run",
-    "Cargo.Test tests::u16_to_u32.executor": "Run",
-    "Cargo.Test tests::u8_to_i8.executor": "Run",
-    "Cargo.Test tests::works.executor": "Run",
-    "Cargo.Test title::tests.executor": "Run",
-    "Cargo.Test title::tests::test_try_from_string.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.rust.reset.selective.auto.import": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "last_opened_file_path": "/Users/martinbago/dev/rust/100-exercises-to-learn-rust",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
-    "org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon": "",
-    "org.rust.first.attach.projects": "true",
-    "settings.editor.selected.configurable": "preferences.lookFeel"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Cargo.Test description::tests.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test integration.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test lib::tests (1).executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test lib::tests (2).executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test lib::tests (3).executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test lib::tests (4).executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test lib::tests (5).executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test lib::tests.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test status::tests.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test test_saturating_u16.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::bool_to_u8.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_intro.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_ops.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::u16_to_u32.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::u8_to_i8.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::works.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test title::tests.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test title::tests::test_try_from_string.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.rust.reset.selective.auto.import&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/Users/martinbago/dev/rust/100-exercises-to-learn-rust&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;org.rust.cargo.project.model.PROJECT_DISCOVERY&quot;: &quot;true&quot;,
+    &quot;org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon&quot;: &quot;&quot;,
+    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
-}]]></component>
-  <component name="RunManager" selected="Cargo.Test tests::test_intro">
+}</component>
+  <component name="RunManager" selected="Cargo.Test lib::tests">
     <configuration name="Run packages" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
       <option name="command" value="run --package packages --bin packages" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
@@ -481,8 +471,8 @@
         <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Test description::tests" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package outro_04 --lib -- description::tests" />
+    <configuration name="Test lib::tests" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="command" value="test --package vec --lib -- tests" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
       <envs />
       <option name="emulateTerminal" value="true" />
@@ -568,11 +558,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Cargo.Test lib::tests" />
         <item itemvalue="Cargo.Test title::tests::test_try_from_string" />
         <item itemvalue="Cargo.Test title::tests" />
         <item itemvalue="Cargo.Test tests::test_intro" />
         <item itemvalue="Cargo.Test status::tests" />
-        <item itemvalue="Cargo.Test description::tests" />
       </list>
     </recent_temporary>
   </component>
@@ -601,6 +591,8 @@
       <workItem from="1796145731445" duration="2153000" />
       <workItem from="1796147909135" duration="1347000" />
       <workItem from="1796149839356" duration="3889000" />
+      <workItem from="1797079592176" duration="184000" />
+      <workItem from="1797079787580" duration="1471000" />
     </task>
     <servers />
   </component>

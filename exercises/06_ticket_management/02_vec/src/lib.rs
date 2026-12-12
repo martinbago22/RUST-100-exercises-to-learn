@@ -15,7 +15,14 @@ pub fn fibonacci(n: u32) -> u32 {
     //
     // Hint: use a `Vec` to memoize the results you have already calculated
     // so that you don't have to recalculate them several times.
-    todo!()
+    let casted = n as usize;
+    let mut sequence: Vec<u32> = vec![0,1];
+    for num in 2..= casted {
+        let next: u32 = sequence[num - 1] + sequence[num - 2];
+        sequence.push(next);
+    }
+
+    sequence[casted]
 }
 
 #[cfg(test)]
