@@ -310,7 +310,15 @@
   <component name="ChangeListManager">
     <list default="true" id="92ee4bfc-5deb-42bd-83b8-45e7604c31c3" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/02_vec/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/02_vec/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/03_resizing/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/03_resizing/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/04_iterators/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/04_iterators/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/05_iter/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/05_iter/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/06_lifetimes/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/06_lifetimes/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/07_combinators/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/07_combinators/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/08_impl_trait/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/08_impl_trait/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/09_impl_trait_2/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/09_impl_trait_2/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/10_slices/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/10_slices/src/lib.rs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/exercises/06_ticket_management/11_mutable_slices/src/lib.rs" beforeDir="false" afterPath="$PROJECT_DIR$/exercises/06_ticket_management/11_mutable_slices/src/lib.rs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -332,60 +340,60 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000007795906" />
-      <entry key="S2" value="1.0075618415170458" />
-      <entry key="S5" value="1.2108035169707971" />
-      <entry key="S10" value="1.6491279624191257" />
-      <entry key="S30" value="2.5321020922420248" />
-      <entry key="S60" value="3.480265205195646" />
-      <entry key="M2" value="6.567123741437338" />
-      <entry key="M5" value="21.08494835289354" />
-      <entry key="M10" value="50.3072748868969" />
-      <entry key="M15" value="78.76764158631539" />
-      <entry key="M30" value="139.06431483502084" />
-      <entry key="H1" value="193.9336864680541" />
-      <entry key="H2" value="231.8457329888032" />
-      <entry key="H4" value="259.85671832667225" />
-      <entry key="D1" value="562.539133462023" />
-      <entry key="W1" value="1659.503307830274" />
+      <entry key="MS500" value="1.0000785515898019" />
+      <entry key="S2" value="1.0945610480897732" />
+      <entry key="S5" value="1.513079190374067" />
+      <entry key="S10" value="2.5669654519098453" />
+      <entry key="S30" value="5.742442216587327" />
+      <entry key="S60" value="8.17180991993878" />
+      <entry key="M2" value="13.68403606732953" />
+      <entry key="M5" value="30.562575651555793" />
+      <entry key="M10" value="46.536742077906524" />
+      <entry key="M15" value="55.16607546460053" />
+      <entry key="M30" value="71.67853740313383" />
+      <entry key="H1" value="101.78918612380345" />
+      <entry key="H2" value="150.70030785005198" />
+      <entry key="H4" value="202.2122743702722" />
+      <entry key="D1" value="380.8158960931622" />
+      <entry key="W1" value="1605.2570974627154" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.0438833171661157E-93" />
-      <entry key="S2" value="6.788504546318317E-24" />
-      <entry key="S5" value="6.223507557114525E-10" />
-      <entry key="S10" value="3.2368459300023415E-5" />
-      <entry key="S30" value="0.05016123558586503" />
-      <entry key="S60" value="0.35159595602830335" />
-      <entry key="M2" value="1.173275914058959" />
-      <entry key="M5" value="4.855166061948319" />
-      <entry key="M10" value="13.107483112235094" />
-      <entry key="M15" value="21.522595551127107" />
-      <entry key="M30" value="39.77842735710595" />
-      <entry key="H1" value="56.63093323150637" />
-      <entry key="H2" value="68.34371090967728" />
-      <entry key="H4" value="76.63878145944147" />
-      <entry key="D1" value="152.4166567848463" />
-      <entry key="W1" value="369.85111707381196" />
+      <entry key="MS100" value="0.09416072227028688" />
+      <entry key="MS500" value="0.7759189112211905" />
+      <entry key="S2" value="1.5135690601114198" />
+      <entry key="S5" value="1.792502740174059" />
+      <entry key="S10" value="2.0553874267915497" />
+      <entry key="S30" value="3.2819579085535757" />
+      <entry key="S60" value="4.5185691443129405" />
+      <entry key="M2" value="6.856007138330668" />
+      <entry key="M5" value="12.833050184321847" />
+      <entry key="M10" value="17.935245962525" />
+      <entry key="M15" value="20.56584764493223" />
+      <entry key="M30" value="25.723572029368146" />
+      <entry key="H1" value="37.181549998955454" />
+      <entry key="H2" value="58.55585103814468" />
+      <entry key="H4" value="82.42738612422909" />
+      <entry key="D1" value="144.79955325746758" />
+      <entry key="W1" value="415.02949894410204" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9138314502294005" />
-      <entry key="MS500" value="0.982139596033356" />
-      <entry key="S2" value="1.0030437738813764" />
-      <entry key="S5" value="1.2087523608606585" />
-      <entry key="S10" value="1.6478739043313717" />
-      <entry key="S30" value="2.5805773948695565" />
-      <entry key="S60" value="3.8258187807142208" />
-      <entry key="M2" value="7.724023674380296" />
-      <entry key="M5" value="25.898021202465483" />
-      <entry key="M10" value="63.35140053981594" />
-      <entry key="M15" value="100.22041554185097" />
-      <entry key="M30" value="178.77928700328212" />
-      <entry key="H1" value="250.5201816699397" />
-      <entry key="H2" value="300.162890427355" />
-      <entry key="H4" value="336.4807430281584" />
-      <entry key="D1" value="714.9513669626264" />
-      <entry key="W1" value="2029.3529863486592" />
+      <entry key="MS100" value="0.9336426592949644" />
+      <entry key="MS500" value="1.255785601510811" />
+      <entry key="S2" value="2.166534182567893" />
+      <entry key="S5" value="2.951644050273782" />
+      <entry key="S10" value="4.321608388827306" />
+      <entry key="S30" value="8.746759669279315" />
+      <entry key="S60" value="12.471201792675416" />
+      <entry key="M2" value="20.37601070936508" />
+      <entry key="M5" value="43.28408427971493" />
+      <entry key="M10" value="64.3970676210429" />
+      <entry key="M15" value="75.67533131501266" />
+      <entry key="M30" value="97.36685592200537" />
+      <entry key="H1" value="138.9445735956338" />
+      <entry key="H2" value="209.23490794648237" />
+      <entry key="H4" value="284.62444634530925" />
+      <entry key="D1" value="525.6109901508346" />
+      <entry key="W1" value="2020.2849067394448" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -410,6 +418,7 @@
     &quot;Cargo.Test status::tests.executor&quot;: &quot;Run&quot;,
     &quot;Cargo.Test test_saturating_u16.executor&quot;: &quot;Run&quot;,
     &quot;Cargo.Test tests::bool_to_u8.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::resizing.executor&quot;: &quot;Run&quot;,
     &quot;Cargo.Test tests::test_intro.executor&quot;: &quot;Run&quot;,
     &quot;Cargo.Test tests::test_ops.executor&quot;: &quot;Run&quot;,
     &quot;Cargo.Test tests::u16_to_u32.executor&quot;: &quot;Run&quot;,
@@ -435,7 +444,7 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
   }
 }</component>
-  <component name="RunManager" selected="Cargo.Test lib::tests">
+  <component name="RunManager" selected="Cargo.Test lib::tests (5)">
     <configuration name="Run packages" type="CargoCommandRunConfiguration" factoryName="Cargo Command">
       <option name="command" value="run --package packages --bin packages" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
@@ -471,76 +480,76 @@
         <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Test lib::tests (2)" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="command" value="test --package combinators --lib -- tests" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Test lib::tests (3)" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="command" value="test --package impl_trait --lib -- tests" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Test lib::tests (4)" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="command" value="test --package impl_trait_2 --lib -- tests" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Test lib::tests (5)" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="command" value="test --package mut_slice --lib -- tests" />
+      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
+      <envs />
+      <option name="emulateTerminal" value="true" />
+      <option name="channel" value="DEFAULT" />
+      <option name="requiredFeatures" value="true" />
+      <option name="allFeatures" value="false" />
+      <option name="withSudo" value="false" />
+      <option name="buildTarget" value="REMOTE" />
+      <option name="backtrace" value="SHORT" />
+      <option name="isRedirectInput" value="false" />
+      <option name="redirectInputPath" value="" />
+      <method v="2">
+        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="Test lib::tests" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package vec --lib -- tests" />
-      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
-      <envs />
-      <option name="emulateTerminal" value="true" />
-      <option name="channel" value="DEFAULT" />
-      <option name="requiredFeatures" value="true" />
-      <option name="allFeatures" value="false" />
-      <option name="withSudo" value="false" />
-      <option name="buildTarget" value="REMOTE" />
-      <option name="backtrace" value="SHORT" />
-      <option name="isRedirectInput" value="false" />
-      <option name="redirectInputPath" value="" />
-      <method v="2">
-        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Test status::tests" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package outro_04 --lib -- status::tests" />
-      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
-      <envs />
-      <option name="emulateTerminal" value="true" />
-      <option name="channel" value="DEFAULT" />
-      <option name="requiredFeatures" value="true" />
-      <option name="allFeatures" value="false" />
-      <option name="withSudo" value="false" />
-      <option name="buildTarget" value="REMOTE" />
-      <option name="backtrace" value="SHORT" />
-      <option name="isRedirectInput" value="false" />
-      <option name="redirectInputPath" value="" />
-      <method v="2">
-        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Test tests::test_intro" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package intro_05 --lib -- tests::test_intro --exact" />
-      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
-      <envs />
-      <option name="emulateTerminal" value="true" />
-      <option name="channel" value="DEFAULT" />
-      <option name="requiredFeatures" value="true" />
-      <option name="allFeatures" value="false" />
-      <option name="withSudo" value="false" />
-      <option name="buildTarget" value="REMOTE" />
-      <option name="backtrace" value="SHORT" />
-      <option name="isRedirectInput" value="false" />
-      <option name="redirectInputPath" value="" />
-      <method v="2">
-        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Test title::tests" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package outro_04 --lib -- title::tests" />
-      <option name="workingDirectory" value="file://$PROJECT_DIR$" />
-      <envs />
-      <option name="emulateTerminal" value="true" />
-      <option name="channel" value="DEFAULT" />
-      <option name="requiredFeatures" value="true" />
-      <option name="allFeatures" value="false" />
-      <option name="withSudo" value="false" />
-      <option name="buildTarget" value="REMOTE" />
-      <option name="backtrace" value="SHORT" />
-      <option name="isRedirectInput" value="false" />
-      <option name="redirectInputPath" value="" />
-      <method v="2">
-        <option name="CARGO.BUILD_TASK_PROVIDER" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="Test title::tests::test_try_from_string" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
-      <option name="command" value="test --package outro_04 --lib -- title::tests::test_try_from_string --exact" />
+      <option name="command" value="test --package slice --lib -- tests" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$" />
       <envs />
       <option name="emulateTerminal" value="true" />
@@ -558,11 +567,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Cargo.Test lib::tests (5)" />
         <item itemvalue="Cargo.Test lib::tests" />
-        <item itemvalue="Cargo.Test title::tests::test_try_from_string" />
-        <item itemvalue="Cargo.Test title::tests" />
-        <item itemvalue="Cargo.Test tests::test_intro" />
-        <item itemvalue="Cargo.Test status::tests" />
+        <item itemvalue="Cargo.Test lib::tests (4)" />
+        <item itemvalue="Cargo.Test lib::tests (3)" />
+        <item itemvalue="Cargo.Test lib::tests (2)" />
       </list>
     </recent_temporary>
   </component>
@@ -592,7 +601,8 @@
       <workItem from="1796147909135" duration="1347000" />
       <workItem from="1796149839356" duration="3889000" />
       <workItem from="1797079592176" duration="184000" />
-      <workItem from="1797079787580" duration="1471000" />
+      <workItem from="1797079787580" duration="5115000" />
+      <workItem from="1797329113524" duration="7285000" />
     </task>
     <servers />
   </component>
