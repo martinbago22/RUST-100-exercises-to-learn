@@ -44,8 +44,21 @@ impl TicketStore {
         }
     }
 
-    pub fn add_ticket(&mut self, ticket: Ticket) {
-        self.tickets.push(ticket);
+    pub fn add_ticket(&mut self, ticket_draft: TicketDraft) -> TicketId {
+        let mut last_id: u64 = 1;
+        if let Some(ticket) = self.tickets.last() {
+            last_id = ticket.id.0 + 1;
+        }
+
+        let new_ticket: Ticket = Ticket { id: TicketId(last_id), title: ticket_draft.title, description: ticket_draft.description, status: Status::ToDo }; 
+
+        self.tickets.push(new_ticket.clone());
+        
+        new_ticket.id
+    }
+
+    pub fn get(&self, id: TicketId) -> Option<&Ticket> {
+        self.tickets.iter().find(|ticket| ticket.id == id)
     }
 }
 

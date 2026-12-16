@@ -2,9 +2,9 @@
 //  The slice should be modified in place.
 
 fn squared(elements: &mut[i32]) {
-    elements
-        .iter()
-        .map(|&mut num| num = num.pow(2))
+    for num in elements.iter_mut() {
+        *num = *num * *num
+    }
 }
 
 #[cfg(test)]
