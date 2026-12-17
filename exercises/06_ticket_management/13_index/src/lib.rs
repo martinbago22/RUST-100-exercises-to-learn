@@ -14,7 +14,15 @@ impl Index<TicketId> for TicketStore {
     type Output = Ticket;
 
     fn index(&self, index: TicketId) -> &Self::Output {
-        
+        self.get(index).expect(format!("Invalid index: [{}] for {:?}", index.0, self.tickets).as_str())
+    }
+}
+
+impl Index<&TicketId> for TicketStore {
+    type Output = Ticket;
+
+    fn index(&self, index: &TicketId) -> &Self::Output {
+        &self[*index]
     }
 }
 
